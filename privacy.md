@@ -4,7 +4,7 @@ title: MacroCycle Privacy Policy
 
 # MacroCycle Privacy Policy
 
-**Effective date:** December 19, 2026
+**Effective date:** December 20, 2026
 
 MacroCycle is a calorie and macro tracker for iPhone, made by Lorenzo Decaria, an independent developer ("I", "me"). This policy explains what the app does with your information. The short version:
 
@@ -49,6 +49,8 @@ To learn which features are used and where the app is confusing, MacroCycle send
 
 **What is never sent:** food names, amounts, calories or macros, targets, weight, height, age, sex, goals, day types, anything you type or say, search queries, barcodes, Apple Health data, meal times, dates of logging, location or device name.
 
+**Crash and error reports:** if the app crashes or hits an unexpected error, a report is sent the next time it opens, through the same service and under the same random ID. It contains the type of error, its message and where in MacroCycle's code it happened (a stack trace), with the app and iOS versions. It never contains your food log, profile or anything you typed. Reports are only sent while usage statistics are on.
+
 The app does not record your screen, IP addresses are discarded by PostHog and not stored, and there are no user profiles.
 
 **Turning it off:** Settings › Privacy › Share anonymous usage stats. When it's off, nothing is sent.
@@ -85,7 +87,7 @@ MacroCycle does not sell or share personal data for advertising, and does not us
 
 Under the California Consumer Privacy Act, as amended by the CPRA, you have the right to know what personal information is collected about you, to request its deletion or correction, to opt out of its sale or sharing, to limit the use of sensitive personal information, and not to be discriminated against for using these rights.
 
-- **Categories collected** in the last 12 months: internet or other electronic activity (anonymous usage events, as described in section 4); commercial information (subscription status and purchase records, through RevenueCat, section 5); identifiers (random app-generated IDs and IP addresses received by service providers in the course of a request; PostHog discards IP addresses); and, only if you turn on food-match sharing, which catalog foods you chose instead of a suggestion (section 4), which may be considered health-related information.
+- **Categories collected** in the last 12 months: internet or other electronic activity (anonymous usage events and crash and error reports, as described in section 4); commercial information (subscription status and purchase records, through RevenueCat, section 5); identifiers (random app-generated IDs and IP addresses received by service providers in the course of a request; PostHog discards IP addresses); and, only if you turn on food-match sharing, which catalog foods you chose instead of a suggestion (section 4), which may be considered health-related information.
 - **Sources:** the app on your iPhone.
 - **Purposes:** providing the app and your subscription, and improving the app.
 - **Disclosures:** only to the service providers named in this policy (PostHog, RevenueCat, Open Food Facts for barcode lookups, and Apple), to provide those services.
