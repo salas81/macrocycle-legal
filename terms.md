@@ -4,7 +4,7 @@ title: MacroCycle Terms of Use
 
 # MacroCycle Terms of Use
 
-**Effective date:** December 19, 2026
+**Effective date:** December 25, 2026
 
 These terms apply to the MacroCycle app for iPhone, made by Lorenzo Decaria, an independent developer based in California ("I", "me"). By downloading or using MacroCycle you agree to them. If you don't agree, please don't use the app.
 
@@ -48,6 +48,8 @@ Your food log and profile are stored on your iPhone, not by me. You're responsib
 ## 6. Acceptable use
 
 Don't misuse MacroCycle: don't try to break, reverse-engineer or interfere with the app or the services it uses (such as Open Food Facts), get around subscription checks, or use the app in violation of the law.
+
+**Feature requests board.** What you post there (requests and comments) is public. There is no tolerance for objectionable content or abusive users: don't post anything offensive, hateful, sexual, threatening, misleading or illegal, spam or advertising, or anyone's personal information, including your own. I may remove any post and block anyone who breaks these rules, without notice. You can report posts and hide posts from a person from inside the app; reports are reviewed within 24 hours. You keep ownership of what you post, and give me permission to show it in the app and to use the ideas to improve MacroCycle, without payment.
 
 ## 7. Changes to the app and these terms
 
